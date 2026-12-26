@@ -345,25 +345,25 @@ border-radius: 0px !important; }
 /* CHAT */
 
 .s-chat-message:nth-child(even) /* Even Numbered Messages */ {
-background: rgba(0,0,0,1) !important;
-color: #000000 !important;
+background: rgb(255,0,0) !important;
+color: #ffa500 !important;
 border: none !important
 }
 
 .s-chat-message:nth-child(odd) /* Odd Numbered Messages */ {
-background: rgba(0,0,0,1) !important;
-color: #0000rgb(226,0,0);
+background: rgb(38,0,255)) !important;
+color: rgb(6,249,204);
 border: none !important
 }
 
 .s-chat-message__pinned /* Pinned Message */ {
-background: rgba(0,0,0,1) !important;
-color: #000000 !important;
+background: rgb(195,0,255) !important;
+color: #ff005b !important;
 border: none !important
 }
 
 .s-chat-message_timestamp /* Timestamps */ {
-color: #000000 !important;
+color: #79be46 !important;
 }
 
 div#chatMessageContainer {
@@ -371,7 +371,7 @@ border: none !important;
 }
 
 button#label_currentChannel /* Channel Button ie. Main, Sales */ {
-background: rgba(0,0,0,1) !important;
+background: rgb(255,255,255) !important;
 color: #000000 !important;
 border: none !important
 }
