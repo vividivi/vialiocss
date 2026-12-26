@@ -1,0 +1,419 @@
+/* FONTS - Import from Google Fonts */
+ 
+@import url('<style> https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+ 
+body {font-family: '"Playfair Display", serif;'}
+
+.topbar {font-family: '"Playfair Display", serif;'}
+
+.navbar {font-family: '"Playfair Display", serif;' }
+
+/* BACKGROUNDS 
+The first one is for PC, the second is for mobile. You can also use an image in the second one
+via replacing #HEX with url('IMG LINK') center center fixed;
+BUT I recommend repeating patterns rather than full images. */
+ 
+@media screen and (min-width: 601px) { 
+body {
+background: #4d464f center center fixed;
+background-image: url('https://i.ibb.co/84cY6FjR/giphy.gif');
+background-size: 30%;
+color: #957E86;}
+
+@media screen and (max-width: 600px){
+body {
+background: #HEX;
+background-size: cover;
+color: #HEX; } }
+
+/* SCROLL BOXES */
+ 
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #FFD896 ;}
+::-webkit-scrollbar-thumb {
+background: #FFEBC6 ; } 
+
+/* HEADERS -
+H1 is the big header that says 'X's Den'
+H2 is not used anywhere in the default look unless you want to use it.
+H3 is used in the side bar (above the energy panel, achievement panel, etc. */
+ 
+h1 {
+color: #FFEBC6 !important;
+font-size: 0px;
+text-align: center !important;
+font-family: "Playfair Display", serif;}
+
+h2 {
+color: #000000 !important;
+font-size: 24px;}
+
+h3 {
+color: #FFEBC6  !important;
+font-size: 18px;}
+
+/* LINKS
+Color of links. This will affect all links on your page.
+Plan accordingly. */
+ 
+a:link,
+a:visited {
+color: #957e86 !important;
+background: none !important; }
+   
+a:hover {
+color: #6A5961 !important; }
+
+/* MAIN PANEL - The panel in front of your background image. Usually a solid color on Lioden.
+You can make it a solid color by either using a HEX code, or by setting the final number in RGBA to 1.0 */
+   
+.container.main {
+background: rgba(107, 89, 101 ,1.0);
+border: 3px solid #E0B4C0;
+box-shadow: 0px 5px 25px 5px rgb(0,0,0, 0.1);
+border-radius: 5px; }
+.col-md-9 {
+background: none; } 
+
+/* TOPBAR, NAVBAR, & BREADCRUMB */
+ 
+.topbar {
+background: #6A5961 !important;
+color: #957E86  !important;
+border: none !important;
+border-radius: 5px !important;  }
+ 
+.navbar {
+background-color: #1000f2;
+background-image: url("https://i.ibb.co/YBD7jBr7/Untitled360-20261226002938.png");
+color: #E0B4C0 !important;
+background-size: cover;
+box-shadow: 0px 0px 0px 0px #4d464f }
+
+.navbar li a:hover {
+background-color: #1000f2;
+background-image: url("https://i.ibb.co/YBD7jBr7/Untitled360-20261226002938.png");
+color: #E0B4C0 !important; }
+#d71a73#d91b#db1b75
+
+
+/* This is mobile collapable navbar color changes.
+toggle is the button that opens the navbar
+leave .navbar-toggle background set to #HEX to have it inherit the color of the navbar
+navbar-collapse is just there to hide the white line TO BE DONE!!
+*/
+
+.navbar-toggle {
+border: none !important;
+background: #HEX !important;
+}
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important;
+}
+
+/* Bookmark Bar - aka breadcrumb, this is where your link path is shown */
+
+.breadcrumb {
+background-color: #1000f2;
+background-image: url("https://i.ibb.co/YBD7jBr7/Untitled360-20261226002938.png");
+border: none !important;
+border-radius: 5px !important;} 
+.breadcrumb .active {
+color: #957E86; }
+
+* ALERTS 
+.alert is all alerts, only set this one if you want all alerts to be the same color
+.alert-success is the green one you see for hunting, patrolling, etc.
+.alert-danger is red alerts, like inbox
+.alert-warning is also some other red alerts, but I can't remember which ones. keep this
+and danger the same color for best results
+(quick notice maybe? more research)*/
+ 
+.alert {
+background: #6b5965 !important;
+color: #957E86 !important;
+border-width: 3px;
+border-color: #E0B4C0;
+text-align: center !important; }
+.alert-warning {
+background: #6b5965 !important;
+color: #957E86 !important;
+border-width: 3px;
+border-color: #E0B4C0;
+text-align: center !important; }
+.alert-danger {
+background: #6b5965 !important;
+color: #957E86 !important;
+border-width: 3px;
+border-color: #E0B4C0;
+text-align: center !important; }
+.alert-succe#6b5965
+background: #6b5965 !important;
+color: #957E86 !important;
+border-width: 3px;
+border-color: #E0B4C0;
+text-align: center !important; }
+
+/*COMMENT BOX 
+This is a complicated one. please read carefully
+div#CommentBox is the color of the ENTIRE BOX, without comments in it. it is also the container
+.comment is the COMMENTS THEMSELVES
+If you want the flippy floppy colors, where one is a little darker than the other, DO NOT FILL IN ANYTHING FOR
+.comment ONLY FILL IN div#commentBox
+
+.input.bad is the icon to delete comments. you will be the only one to see this
+.input.bad a is the color of the x inside of it
+*/
+
+div#commentBox {
+background: #6b5965 !important;
+border: none;
+border-radius: 0px !important;
+border-color: #E0B4C0 !important;
+color: #6b5965 !important;}
+	
+.comment {     
+background: #6b5965 !important;
+border: 3px solid !important;
+border-bottom: 0px solid !important;
+border-radius: 5px !important;
+color: #E0B4C0 !important;
+box-shadow: 0px 0px 5px 5px #4d464f;
+text-align: center !important;}
+.text-muted { 
+color: #6b5965 !important; }
+
+input.bad {
+background: #6b5965 !important;
+color: #6b5965 !important;}
+input.bad a {
+color: #6b5965 !important; }
+
+table#player.table hr {
+display: none !important; }
+table#player.table div.xlarge { 
+margin-top: 10px !important; }
+
+/* LIODEN LOGO REPLACER - You can use any image, but the 192x120 size works best.
+otherwise it can make your navbar look weird.
+192x120 */
+   
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
+content: url('https://i.ibb.co/k21LJLLM/Untitled362-20261226011258.png');}
+
+/* TEXT BOXES & BUTTONS -
+all text boxes and buttons will be whatever color you put in here
+you can separate them, just by copy and pasting names and the css code behind it
+for example, for input to be red while everything else is white, it would look like this
+input {background: red !important;}
+textarea, select, button.button, a.btn.btn-default.button {background: white !important;} */
+ 
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: #6b5965 !important;
+border: 0px solid #E0B4C0 !important;
+border-radius: 5px !important;
+color: #957E86 !important;
+text-shadow: none !important; }
+
+/* MEMBER ONLINE */
+.member-online {
+    background: #6b5965;
+    content:url('none')!important;
+	border-radius: 0px;
+    width:40px!important;
+    height:40px;
+	margin:-10px;
+	margin-left:10px; }
+	
+/* MEMBER OFFLINE */
+.member-offline {
+    background: #6b5965;
+    content:url('none')!important;
+	border-radius: 0px;
+    width:40px!important;
+    height:40px;
+	margin:-10px;
+	margin-left:10px;
+	filter: saturate(0%); }
+
+/* LION INFO 
+Table - the background behind your table. You can make this a solid color by replacing
+rgba(0, 0, 0, 0.0) with a HEX code, or by replacing the 0.0 with a 1.0 */
+ 
+.table {
+background: rgba(0, 0, 0, 0.0);
+border: none !important;
+border-collapse: separate;
+border-radius: 0px; }
+
+/* .top is where your king's name is displayed
+.bottom is where your number of mutations within your pride is displayed
+th is every other header on your den, like sparring table, reclaim left lions,
+edit details, etc. */
+
+.top, .bottom, th {
+background: #HEX !important;
+color: #HEX !important;
+border: none !important;
+border-radius: 0px !important; }
+
+/* This removes the underline under the 'X mutations in your pride' link
+if you like it, you can just delete the code under this */
+
+.bottom a:visited, .bottom a {
+text-decoration: none !important;}
+
+/* table.left will be used by the sections on the left of the edit your details panel once open
+.inner-table .left is used by the table that displays the names of the sections of
+info about your den, like your territory, your king's stats, etc. 
+.inner-table .right is used by the boxes next to the king's info, that displays the actual info. */
+ 
+.table .left {
+background: #6b5965;
+border-radius: 5px !important; }
+
+.inner-table .left {
+background: #HEX !important;
+border-radius: 0px !important;  }
+
+.inner-table .right {
+background: #HEX !important;
+border-radius: 0px !important; 
+color: #HEX !important; } 
+
+.right_odd {
+background: none !important; }
+
+
+
+/* SIDE PANELS 
+
+you can use https://www.transparenttextures.com/ to have your panel bgs, your progress bars, almost any element in your css have a texture!
+please note that the css provided by the site does NOT work on replaced images, you have to do something weird for those.
+
+if you want a texture for your panels, using the cardboard texture as an example, the code will look like this:
+.panel {
+background-color: #1000f2;
+background-image: url("https://www.transparenttextures.com/patterns/cardboard.png");
+color: #HEX !important;
+border: none !important;
+border-radius: 0px !important;
+box-shadow: none !important;  } */
+ 
+.panel {
+background: #6b5965 !important;
+color: #HEX !important;
+border: 3px solid #E0B4C0 !important;
+border-radius: 5px !important;
+box-shadow: 0px 0px 5px 5px rgba(0,0,0,0.0) inset !important; }
+
+/*IMPRESSION / ALL PROGRESS Bars
+Unless you color the progress bars below, all progress bars will default
+to the colors you put here.
+Bars will also inherit the border-radius value from this one, so it's
+not needed to specify border-radius for all bars. */
+.progress-bar {
+background: #E0B4C0 !important; 
+border-radius: 0px !important; }
+
+/* ENERGY */ .progress-bar-warning { 
+background: #HEX !important;
+color: #HEX !important;}
+/* HUNGER */ .progress-bar-danger { 
+background: #HEX !important;
+color: #HEX !important;}
+/* EXP + ACHIEVEMENTS */ .progress-bar-success { 
+background: #HEX !important;
+color: #HEX !important;}
+
+/* This is the text that reads Energy: X% */
+.progress div {
+color: #6b5965 !important; }
+
+/* This is the background of the progress bars. */
+.progress {
+background: #e8dfdf;
+color: #6b5965 !important;
+border-radius: 0px !important; }
+
+/* CHAT */
+
+button#label_currentChannel {
+border: 3px solid #E0B4C0 !important;
+background: #6b5965 !important; }
+
+div#chatMessageContainer {
+border: none !important; }
+
+/* PINNED MESSAGES - This will change the background color of where staff pin news */
+
+.s-chat-message__pinned {
+background-color: #6b5965 !important;
+color: #957E86 !important;
+border: 3px solid #E0B4C0 !important; }
+
+/* Odd will show at the TOP of chat, even will show every other message under it. If you want both colors the same, just copy and
+paste the code for each option*/ 
+
+.s-chat-message:nth-child(even) {
+background: #e8dfdf !important;
+border: 3px solid #E0B4C0 !important; 
+color: #ff0000; }
+.s-chat-message:nth-child(odd) {
+background: #6b5965 !important;
+border: 3px solid #E0B4C0 !important; 
+color: #ff0000;
+}
+
+.s-chat-message_timestamp {
+color: #957E86 !important; }
+
+/* Channel Selector */ 
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+background: #6b5965 !important;
+color: #957E86 !important;	
+border: 3px solid #E0B4C0 !important;
+border-radius: 5px !important;
+box-shadow: none !important; }
+
+/* Emote List
+Keep border-top on div.emoteList.active::before as none, otherwise you'll
+have a super weird gap between the emotelist and the little triangle*/
+
+div.emoteList.active {
+  background: #6b5965 !important;
+  border: 3px solid #E0B4C0 !important;
+  box-shadow: none !important;
+}
+div.emoteList.active::before {
+background: #6b5965
+border-top: 3px solid #E0B4C0 !important;
+border: 3px solid #E0B4C0 !important; }
+
+
+/* This changes the color of pinged messages. Yes, it has to say background-color
+no it doesn't work if you just do background.
+may 8th: stop touchy */
+	
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+background-color: #957E86 !important;
+border-left: 6px solid #6b5965 !important;
+color: #E0B4C0 !important; }
+
+/* This is the character counter, that displays X/150 */
+
+div#lblCharacterCounter {
+color: #957E86 !important; }
+
+/* I can't remember what this does but I know things get weird if you touch it
+that means do NOT touch it.
+i'm being so fr stop touching this */
+html.nolayout {
+background: none !important; }
