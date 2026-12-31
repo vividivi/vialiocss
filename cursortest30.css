@@ -1,0 +1,38 @@
+/* default: paw idle */
+* {
+    cursor: url('https://i.ibb.co/v6h70TzQ/Untitled371-20261231162024.png') 5 2, default !important;
+}
+
+/* linked text: paw finger */
+a:hover {
+cursor: url('https://i.ibb.co/5XQKHpsc/Untitled371-20261231162018.png') 5 2, pointer !important;
+
+/* dynasty, achievements, showcase, beetle book, view breed reqs, view log, view attack history: paw finger */
+div.left {
+cursor: url('https://i.ibb.co/Pzb77Q3j/Untitled371-20261231160049.png') 5 2, auto !important;}
+
+/* feed all, play all: paw extend */
+.feature {
+cursor: url('https://i.ibb.co/Pzb77Q3j/Untitled371-20261231160049.png') 5 2, auto !important;}
+
+/* links on side: paw extend */
+h3 {
+cursor: url('https://i.ibb.co/Pzb77Q3j/Untitled371-20261231160049.png') 5 2, auto !important;}
+
+/* my credit, no editing */
+ 
+.breadcrumb::after {
+content: "Paw cursor by #474966";
+color: rgb(230, 230, 230, 0.5);
+position: absolute;
+right: 13%;
+z-index: 100; }
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+.breadcrumb::after {
+right: 20%;}}
+@media only screen and (max-width: 991px) and (min-width: 768px)  {
+.breadcrumb::after {
+right: 20%;}}
+@media only screen and (max-width: 767px) {
+.breadcrumb::after {
+right: 22%;}}
