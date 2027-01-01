@@ -1,0 +1,548 @@
+/* fonts */
+@import url('<style> https://fonts.googleapis.com/css2?family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+ 
+body {font-family: '"Playfair Display", serif;'
+}
+
+.topbar {font-family: '"Playfair Display", serif;'
+}
+
+.navbar {font-family: '"Playfair Display", serif;'
+}
+
+/* pc background images */
+@media screen and (min-width: 601px) { 
+body {
+background-image: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png');
+background-size: 100% 100%;
+color: #957E86; 
+cursor: url('https://i.ibb.co/3ygGtVtt/Untitled371-20261231005307.png'), auto;
+}}
+
+/* mobile background images */
+@media screen and (max-width: 600px){
+body {
+background: #6b5965 center center fixed;
+background-size: 30%;
+color: #957E86; 
+}}
+
+/* scrolling bar */
+::-webkit-scrollbar {
+width: 7px;
+height: 7px; 
+}
+::-webkit-scrollbar-track {
+background: #6b5965 ;
+}
+::-webkit-scrollbar-thumb {
+background: #E0B4C0 ;
+} 
+
+/* headers
+11 = ugly header that says one's den
+h2 = useless
+h3 = side bar (important) */
+h1 {
+color: #E0B4C0 !important;
+font-size: 0px;
+text-align: center !important;
+font-family: "Playfair Display", serif;
+}
+
+h2 {
+color: #E0B4C0 !important;
+font-size: 24px;
+}
+
+h3 {
+color: #E0B4C0  !important;
+font-size: 18px;
+}
+
+/* all links */
+a:link,
+a:visited {
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 1px #b38390;
+background: none !important;
+}
+   
+a:hover {
+color: #6A5961 !important;
+}
+
+/* main container */
+.container.main {
+background: rgb(77,70,79, 0.5);
+border: 0px rgb(176,23,219);
+box-shadow: 0px 5px 10px 1px rgb(77,70,79, 0.5);
+border-radius: 5px; }
+.col-md-9 {
+background: none;
+} 
+
+/* pc topbar and navbar */
+.topbar {
+background-image: linear-gradient(to bottom, #e8dfdf, #E0B4C0) !important;
+color: #e8dfdf  !important;
+border: none !important;
+border-radius: 5px !important;
+}
+ 
+.navbar {
+background-image: linear-gradient(to bottom, #E0B4C0, #e8dfdf) !important;
+color: #E0B4C0 !important;
+box-shadow: none;
+border: 3px solid #e8dfdf;
+border-radius: 5px
+}
+
+.navbar li a:hover {
+background-color: #4d464f;
+background-image: url("https://i.ibb.co/YBD7jBr7/Untitled360-20261226002938.png");
+color: #E0B4C0 !important;
+}
+
+
+/* mobile navbar */
+.navbar-toggle {
+border: 3px solid #e41f55 !important;
+border-radius: 5px;
+background: #bf226c !important;
+}
+
+.navbar-collapse {
+box-shadow: none !important;
+border-top: none !important;
+}
+
+/* breadcrumb stuff */
+.breadcrumb {
+background-color: #4d464f;
+background-image: linear-gradient(to bottom, #6b5965, #4d464f) !important;
+border: 0px solid #e8dfdf !important;
+border-radius: 5px !important;
+box-shadow: 0px 0px 5px 1px rgb(77,70,79, 0.5) !important;
+}
+
+.breadcrumb .active {
+color: #e8dfdf;
+}
+
+.breadcrumb::after {
+content: "CSS by #474966";
+color: rgb(230, 230, 230, 0.5);
+position: absolute;
+right: 18%;
+z-index: 100;
+}
+
+/* alerts
+.alert = every alert
+.alert-success = patrolling, hunting, etcetc
+.alert-danger = main red alerts inbox
+.alert-warning = extra red alerts */
+.alert {
+background: linear-gradient(to bottom, #E0B4C0, #e8dfdf) !important;
+color: #ffffff !important;
+text-align: center !important; 
+border: none;
+}
+
+.alert-warning {
+background: linear-gradient(to bottom, #E0B4C0, #e8dfdf) !important;
+color: #ffffff !important;
+text-align: center !important; 
+border: none;
+}
+
+.alert-danger {
+background: linear-gradient(to bottom, #E0B4C0, #e8dfdf) !important;
+color: #ffffff !important;
+text-align: center !important; 
+border: none;
+}
+
+.alert-success {
+background: linear-gradient(to bottom, #E0B4C0, #e8dfdf) !important;
+color: #ffffff !important;
+text-align: center !important;
+border: none;
+}
+
+/* comment box
+div#CommentBox = container
+.comment = comments
+.input.bad = x sign
+.input.bad a = x*/
+div#commentBox {
+background: #6b5965 !important;
+border: 3px solid #E0B4C0;
+border-radius: 5px !important;
+border-color: #E0B4C0 !important;
+color: #6b5965 !important;
+}
+	
+.comment {     
+background: linear-gradient(to bottom, #E0B4C0, #e8dfdf) !important;
+border: none !important;
+border-bottom: 0px solid !important;
+border-radius: 0px !important;
+color: #ffffff !important;
+text-align: center !important;
+}
+
+.text-muted { 
+color: #ffffff !important;
+}
+
+input.bad {
+background: #e8dfdf !important;
+color: #E0B4C0 !important;}
+input.bad a {
+color: #e8dfdf !important;
+}
+
+table#player.table hr {
+display: none !important; }
+table#player.table div.xlarge { 
+margin-top: 10px !important;
+}
+
+/* lioden logo */
+div.container.main > div:nth-child(1) > nav > div.navbar-header > a > img {
+content: url('https://i.ibb.co/k21LJLLM/Untitled362-20261226011258.png');
+}
+
+/* buttons (post, bookmark, bug box etc) */
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+background: linear-gradient(to bottom, #e8dfdf, #E0B4C0) !important;
+border: 0px solid #E0B4C0 !important;
+border-radius: 5px !important;
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 1px #b38390;
+}
+
+/* queen/king table */
+.table {
+background: rgb(200, 200, 200, 0.5);
+background-image: url('https://i.ibb.co/cS065bh7/Untitled368-20261230201530.png');
+background-size: contain;
+border: 0px solid #FFEBC6 !important;
+border-collapse: separate;
+border-radius: 5px;
+}
+
+/* .top = king's name table
+.bottom = mutation counter table
+th = reclaim lions, edit description etcetc*/
+.top, .bottom, th {
+background-image: linear-gradient(to bottom, #6b5965, #4d464f) !important;
+color: #e8dfdf !important;
+border: 0px solid #E0B4C0 !important;
+border-radius: 5px !important; 
+box-shadow: 0px 0px 5px 1px rgb(77,70,79, 0.5) !important;
+}
+
+.bottom a:visited, .bottom a {
+text-decoration: none !important;}
+
+/* custom queen/king pfp */
+div#lion_image {
+content: url('https://i.ibb.co/wh7X1MVt/Untitled364-20261226231300.png') !important;
+}
+
+/* stats etcetc */
+.table .left {
+background: linear-gradient(to bottom, #e8dfdf, #E0B4C0) !important;
+border-radius: 5px !important;
+}
+
+.table .right {
+background: rgb(107,89,101, 0.0);
+border-radius: 5px !important;
+}
+
+.inner-table .left {
+background-image: linear-gradient(to bottom, #E0B4C0, #fbf3f3) !important;
+border-radius: 5px !important;
+color: #cfa7b2;
+}
+
+.inner-table .right {
+background-image: linear-gradient(to bottom, #E0B4C0, #fbf3f3) !important;
+border-radius: 5px !important; 
+color: #cfa7b2 !important; 
+}
+
+/* side panels */
+.panel {
+background-image: linear-gradient(to bottom, #6b5965, #4d464f) !important;
+color: #e8dfdf !important;
+border: none #E0B4C0 !important;
+border-radius: 5px !important;
+box-shadow: 0px 0px 5px 1px rgb(77,70,79, 0.5) !important;
+}
+
+/* progress bars */
+.progress-bar {
+background: linear-gradient(to bottom, #e8dfdf, #E0B4C0) !important; 
+border-radius: 0px !important;
+box-shadow: none;
+}
+
+/* energy bar */
+.progress-bar-warning { 
+background: #HEX !important;
+color: #HEX !important;
+}
+
+/* hunger bar */
+.progress-bar-danger { 
+background: #HEX !important;
+color: #HEX !important;
+}
+
+/* experience and achievements */
+.progress-bar-success { 
+background: #HEX !important;
+color: #HEX !important;
+}
+
+/* bar text */
+.progress div {
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 0.7px #b38390;
+}
+
+/* bar backgrounds */
+.progress {
+background: #e8dfdf;
+color: #6b5965 !important;
+border-radius: 0px !important;
+}
+
+/* chatbox */
+button#label_currentChannel {
+border: none !important;
+background: #6b5965 !important;
+}
+
+div#chatMessageContainer {
+border: none !important;
+}
+
+/* pinned messages */
+.s-chat-message__pinned {
+background-color: linear-gradient(to bottom, #6b5965, #4d464f) !important;
+color: #957E86 !important;
+border: none !important;
+}
+
+/* messages */ 
+.s-chat-message:nth-child(even) {
+background: #e2dede !important;
+border: 3px solid #E0B4C0 !important; 
+color: #E0B4C0; }
+.s-chat-message:nth-child(odd) {
+background: #6b5965 !important;
+border: 3px solid #E0B4C0 !important; 
+color: #E0B4C0;
+}
+
+a:link, a:visited {
+    color: #E0B4C0;
+}
+
+/* x minutes ago */
+.s-chat-message_timestamp {
+color: #957E86 !important; }
+
+/* chat selector */ 
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+background: #6b5965 !important;
+color: #957E86 !important;	
+border: 3px solid #E0B4C0 !important;
+border-radius: 5px !important;
+}
+
+/* emojis (leave border-top as none) */
+div.emoteList.active {
+  background: #6b5965 !important;
+  border: 3px solid #E0B4C0 !important;
+}
+
+div.emoteList.active::before {
+background: #6b5965;
+border-top: none;
+border: 3px solid #E0B4C0 !important;
+}
+
+
+/* pinged messsages */
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+background-color: #957E86 !important;
+border-left: 6px solid #6b5965 !important;
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 0.7px #b38390;
+}
+
+/* character counter */
+div#lblCharacterCounter {
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 0.7px #b38390;
+}
+
+/* a tutorial said don't touch this so.. */
+html.nolayout {
+background: none !important;
+}
+
+/* king dynasty, feed all play all, etcetc
+div.left = queen/king dynasty, pride dynasty, achievements, showcase, beetle book, view breeding requests, user log, attack history
+idk what .xsmall does but it has something to do with feed all play all */
+.feature {
+background: linear-gradient(to bottom, #e8dfdf, #E0B4C0) !important;
+color: #ffffff !important;
+border: 0px solid #E0B4C0 !important;
+border-radius: 5px !important;
+}
+
+div.left {
+background: linear-gradient(to bottom, #e8dfdf, #E0B4C0) !important;
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 1px #b38390;
+border: none !important;
+border-radius: 5px !important;
+}
+
+.xsmall {
+font-size: 14px !important;
+}
+
+.cave-grid,
+.mound-grid {
+background: linear-gradient(to top, #6b5965, #4d464f) !important;
+color: #cfa7b2 !important;
+text-shadow: 0px 0px 1px #b38390;
+border: none !important;
+border-radius: 5px !important; 
+box-shadow: 0px 0px 5px 1px rgb(77,70,79, 0.5) !important;
+}
+
+/* unsorted cave */
+a[href$="unsorted.php?id=474966"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: 100%;
+padding-left: 100%;
+height: 46.72px;
+}
+
+/* pregnant lionesses cave */
+a[href$="nesting.php"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: fixed;
+padding-left: 100%;
+height: 46.72px;
+}
+
+/* view pride overview cave */
+a[href$="lionoverview.php?id=474966"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: fixed;
+padding-left: 100%;
+height: 46.72px;
+}
+
+/* cave 1 */
+a[href$="cave.php?id=458772"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: fixed;
+padding-left: 100%;
+height: 101.25px;
+}
+
+/* cave 2 */
+a[href$="cave.php?id=415254"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: fixed;
+padding-left: 100%;
+height: 101.25px;
+}
+
+/* cave 3 */
+a[href$="cave.php?id=470866"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: fixed;
+padding-left: 100%;
+height: 101.25px;
+}
+
+/* cave 4 (currently hidden) */
+a[href$="create-cave.php"] > div.cave-grid {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+visibility: hidden;
+position: absolute;
+top: 0px;
+}
+/*the extra cave:
+a[href$="create-cave.php"] > div.cave-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+background-size: fixed;
+padding-left: 100%;
+height: 101.25px;
+}*/
+
+/* beetle mound 1 (currently hidden) */
+div.mound-grid {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+visibility: hidden;
+position: absolute;
+top: 0px;
+}
+/* to not make invisible w/ custom image:
+a[href$="create-mound.php"] > div.mound-grid > img {
+background: url('https://i.ibb.co/Tx64XKMF/Untitled368-20261230201530.png') !important;
+width: 0;
+height: 0;
+padding-top: 80px;
+padding-right: 130px;
+}*/
+
+/* queen/king dynasty */
+a[href$="dynasty.php?mid=474966"] > div.left > img {
+visibility: hidden !important;
+width: 209.83px !important;
+height: 3.71px;
+}
+
+/* pride dynasty */
+a[href$="former_pride.php?mid=474966"] > div.left > img {
+visibility: hidden !important;
+width: 209.83px !important;
+height: 3.71px;
+}
+ 
+/* achievements */
+a[href$="achievements.php?id=474966"] > div.left > img {
+visibility: hidden !important;
+width: 209.83px !important;
+height: 3.71px;
+}
+ 
+/* showcase */
+a[href$="showcase.php?mid=474966"] > div.left > img {
+visibility: hidden !important;
+width: 209.83px !important;
+height: 3.71px;
+}
+
+/* beetle book */
+a[href$="beetle-book.php?id=474966"] > div.left > img {
+visibility: hidden !important;
+width: 209.83px !important;
+height: 3.71px;
+}
