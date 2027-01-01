@@ -1,0 +1,56 @@
+/* CHAT */
+
+button#label_currentChannel {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+div#chatMessageContainer {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+/* PINNED MESSAGES - This will change the background color of where staff pin news */
+
+.s-chat-message__pinned {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+/* Odd will show at the TOP of chat, even will show every other message under it. If you want both colors the same, just copy and
+paste the code for each option*/ 
+
+.s-chat-message:nth-child(even) {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+.s-chat-message_timestamp {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+/* Channel Selector */ 
+.s-chat-sidebar #fraChatChannelMenu,
+button.channelSwitcher, button.channelSwitcher.active {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+/* Emote List
+Keep border-top on div.emoteList.active::before as none, otherwise you'll
+have a super weird gap between the emotelist and the little triangle*/
+
+div.emoteList.active {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+div.emoteList.active::before {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+
+
+/* This changes the color of pinged messages. Yes, it has to say background-color
+no it doesn't work if you just do background.
+may 8th: stop touchy */
+	
+#chatMessageList[data-pings="enabled"] .s-chat-message_mention {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+/* This is the character counter, that displays X/150 */
+
+div#lblCharacterCounter {
+cursor: url('https://i.ibb.co/KjPGpjBB/Untitled373-20270101140135.png') 5 2, auto !important;}
+
+/* I can't remember what this does but I know things get weird if you touch it
+that means do NOT touch it.
+i'm being so fr stop touching this */
+html.nolayout {
+background: none !important; }
