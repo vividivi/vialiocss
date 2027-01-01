@@ -1,0 +1,71 @@
+.breadcrumb::after {
+content: "Paw cursor by #474966";
+color: rgb(230, 230, 230, 0.5);
+position: absolute;
+right: 18%;
+z-index: 100; }
+
+html.nolayout {
+    background: none !important; }
+
+/* forgot what this is: paw point */
+div#fraSidebarChat {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important; 
+}
+
+/* default: paw idle */
+body {
+cursor: url('https://i.ibb.co/TD9LxWZk/Untitled371-20270101131902.png') 5 2, auto !important;}
+
+/* default: paw idle */
+* {
+cursor: url('https://i.ibb.co/TD9LxWZk/Untitled371-20270101131902.png') 5 2, default !important;}
+/* linked text: paw point */
+a:hover {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, pointer !important;}
+
+/* dynasty, achievements, showcase, beetle book, view breed reqs, view log, view attack history: paw point */
+div.left {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+
+/* feed all, play all: paw point */
+.feature {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+
+/* links on side: paw point */
+h3 {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+
+/* caves and mounds: paw point */
+.cave-grid,
+.mound-grid {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+
+/* comment box: paw point */
+div#commentBox {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+input.bad {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+input.bad a {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+
+/* stupid scrollbar */
+::-webkit-scrollbar {
+width: 10px;
+height: 7px; }
+::-webkit-scrollbar-track {
+background: #ffffff ;}
+::-webkit-scrollbar-thumb {
+background: #7b7b7b;
+border-radius: 5px; }
+
+input, textarea, select, button.button,
+a.btn.btn-default.button {
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
+
+button#label_currentChannel {
+border: none !important;
+background: #000000 !important; }
+
+input#btnChatSend { 
+cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
