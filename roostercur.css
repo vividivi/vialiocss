@@ -63,9 +63,5 @@ input, textarea, select, button.button,
 a.btn.btn-default.button {
 cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
 
-button#label_currentChannel {
-border: none !important;
-background: #000000 !important; }
-
 input#btnChatSend { 
 cursor: url('https://i.ibb.co/qMJDDg7r/Untitled371-20270101131949.png') 5 2, auto !important;}
